@@ -274,11 +274,29 @@ def rrg_series(idx_s, bench_s, tf):
 
 
 def r2(x, k=2):
-    return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), k)
+    return None if x is None or not np.isfinite(x) else round(float(x), k)
 
 
 def pct(x):
-    return None if x is None else round(100 * x, 2)
+    return None if x is None or not np.isfinite(x) else round(100 * x, 2)
+
+
+def finite_only(obj, path="", bad=None):
+    """inf / NaN ko None bana do (warna JSON fail ho jaata hai). Kahan mila, print karo."""
+    if bad is None:
+        bad = []
+        out = finite_only(obj, path, bad)
+        if bad:
+            print(f"WARNING: {len(bad)} inf/NaN values None kiye, jaise: {bad[:5]}")
+        return out
+    if isinstance(obj, dict):
+        return {k: finite_only(v, f"{path}.{k}", bad) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [finite_only(v, f"{path}[{i}]", bad) for i, v in enumerate(obj)]
+    if isinstance(obj, (float, np.floating)) and not np.isfinite(obj):
+        bad.append(path)
+        return None
+    return obj
 
 
 def analyse(groups, close, vol, bench):
@@ -606,6 +624,7 @@ def main():
     status.update({"asof": res["asof"], "priced": res["priced"], "universe": res["universe"],
                    "groups": {k: len(v) for k, v in res["groups"].items()}})
     os.makedirs(OUT, exist_ok=True)
+    res = finite_only(res)
     payload = json.dumps(res, separators=(",", ":"), allow_nan=False)
     with open(os.path.join(OUT, "data.json"), "w") as f:
         f.write(payload)
