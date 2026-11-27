@@ -102953,3 +102953,510 @@ date,index,close
 2026-11-20,Nifty500 Multifactor MQVLv 50,30397.1
 2026-11-20,Nifty500 Quality 50,18918.2
 2026-11-20,Nifty500 Shariah,6939.4
+2026-11-23,India VIX,17.7
+2026-11-23,NIFTY Alpha Low-Volatility 30,26777.6
+2026-11-23,NIFTY Alpha Quality Low-Volatility 30,22648.25
+2026-11-23,NIFTY Alpha Quality Value Low-Volatility 30,19841.8
+2026-11-23,NIFTY LargeMidcap 250,16825.95
+2026-11-23,NIFTY Midcap 100,61403.2
+2026-11-23,NIFTY Midcap150 Quality 50,23270.95
+2026-11-23,NIFTY Quality Low-Volatility 30,16979.95
+2026-11-23,NIFTY SME EMERGE,14093.55
+2026-11-23,NIFTY Smallcap 100,19314.4
+2026-11-23,NIFTY100 Alpha 30,17739.25
+2026-11-23,NIFTY100 ESG,5155.05
+2026-11-23,NIFTY100 Enhanced ESG,5190.0
+2026-11-23,NIFTY100 Quality 30,5694.0
+2026-11-23,NIFTY200 Quality 30,19717.7
+2026-11-23,NIFTY50 Equal Weight,33629.25
+2026-11-23,NIFTY500 Value 50,15486.0
+2026-11-23,Nifty 10 yr Benchmark G-Sec,2657.14
+2026-11-23,Nifty 10 yr Benchmark G-Sec (Clean Price),852.65
+2026-11-23,Nifty 100,26217.3
+2026-11-23,Nifty 1000,5775.65
+2026-11-23,Nifty 11-15 yr G-Sec Index,3370.05
+2026-11-23,Nifty 15 yr and above G-Sec Index,3538.81
+2026-11-23,Nifty 1D Rate Index,2629.03
+2026-11-23,Nifty 200,14362.3
+2026-11-23,Nifty 4-8 yr G-Sec Index,3326.23
+2026-11-23,Nifty 50,25349.65
+2026-11-23,Nifty 50 Arbitrage,2770.29
+2026-11-23,Nifty 50 Futures Index,6138.81
+2026-11-23,Nifty 50 Futures TR Index,27248.67
+2026-11-23,Nifty 500,23748.15
+2026-11-23,Nifty 8-13 yr G-Sec,3037.83
+2026-11-23,Nifty AI Catalysts,1033.13
+2026-11-23,Nifty Alpha 50,52978.5
+2026-11-23,Nifty Auto,28490.7
+2026-11-23,Nifty BHARAT Bond Index - April 2030,1612.18
+2026-11-23,Nifty BHARAT Bond Index - April 2031,1461.79
+2026-11-23,Nifty BHARAT Bond Index - April 2032,1323.33
+2026-11-23,Nifty BHARAT Bond Index - April 2033,1281.26
+2026-11-23,Nifty Bank,62585.35
+2026-11-23,Nifty CPSE,6146.3
+2026-11-23,Nifty Capital Goods,15435.0
+2026-11-23,Nifty Capital Markets,5740.05
+2026-11-23,Nifty Cement,14669.15
+2026-11-23,Nifty Chemicals,28414.2
+2026-11-23,Nifty Commercial & Transport Services,13869.01
+2026-11-23,Nifty Commodities,9392.25
+2026-11-23,Nifty Composite G-sec Index,3131.3
+2026-11-23,Nifty Conglomerate 50,14986.95
+2026-11-23,Nifty Construction,11218.32
+2026-11-23,Nifty Consumer Durables,38715.25
+2026-11-23,Nifty Consumer Services,3735.15
+2026-11-23,Nifty Core Housing,15589.8
+2026-11-23,Nifty Dividend Opportunities 50,5855.6
+2026-11-23,Nifty EV & New Age Automotive,3208.95
+2026-11-23,Nifty Energy,36655.1
+2026-11-23,Nifty FMCG,48312.55
+2026-11-23,Nifty Financial Services,28153.5
+2026-11-23,Nifty Financial Services 25/50,30017.3
+2026-11-23,Nifty Financial Services Ex-Bank,31980.75
+2026-11-23,Nifty Growth Sectors 15,11802.1
+2026-11-23,Nifty Healthcare Index,17432.2
+2026-11-23,Nifty High Beta 50,4368.45
+2026-11-23,Nifty High Dividend Yield 15,22346.22
+2026-11-23,Nifty Hospitals,4501.08
+2026-11-23,Nifty Housing,12074.85
+2026-11-23,Nifty Housing Finance,706.93
+2026-11-23,Nifty IPO,2409.35
+2026-11-23,Nifty IT,31850.8
+2026-11-23,Nifty India Consumption,12262.25
+2026-11-23,Nifty India Corporate Group Index - Aditya Birla Group,9606.97
+2026-11-23,Nifty India Corporate Group Index - Mahindra Group,38542.64
+2026-11-23,Nifty India Corporate Group Index - Tata Group,14569.22
+2026-11-23,Nifty India Corporate Group Index - Tata Group 25% Cap,14354.45
+2026-11-23,Nifty India Defence,8839.95
+2026-11-23,Nifty India Defence Equal Weight,8348.59
+2026-11-23,Nifty India Digital,8694.75
+2026-11-23,Nifty India FPI 150,1600.25
+2026-11-23,Nifty India Infrastructure & Logistics,11733.45
+2026-11-23,Nifty India Internet,1411.6
+2026-11-23,Nifty India Manufacturing,15867.7
+2026-11-23,Nifty India New Age Consumption,12239.7
+2026-11-23,Nifty India Railways PSU,2538.4
+2026-11-23,Nifty India Select 5 Corporate Groups (MAATR),39122.3
+2026-11-23,Nifty India Tourism,8421.8
+2026-11-23,Nifty Infrastructure,9530.35
+2026-11-23,Nifty Insurance,1856.01
+2026-11-23,Nifty Low Volatility 50,24893.7
+2026-11-23,Nifty MNC,30560.05
+2026-11-23,Nifty Media,1749.2
+2026-11-23,Nifty Metal,11819.25
+2026-11-23,Nifty Microcap 250,24880.7
+2026-11-23,Nifty MidSmall Financial Services,22251.25
+2026-11-23,Nifty MidSmall Healthcare,54242.1
+2026-11-23,Nifty MidSmall IT & Telecom,10179.6
+2026-11-23,Nifty MidSmall India Consumption,18662.35
+2026-11-23,Nifty MidSmallcap 400,20765.7
+2026-11-23,Nifty MidSmallcap400 50:50,20249.85
+2026-11-23,Nifty MidSmallcap400 Momentum Quality 100,51096.85
+2026-11-23,Nifty Midcap 150,22542.45
+2026-11-23,Nifty Midcap 50,17695.35
+2026-11-23,Nifty Midcap Liquid 15,16403.95
+2026-11-23,Nifty Midcap Select,14199.6
+2026-11-23,Nifty Midcap150 Momentum 50,62095.75
+2026-11-23,Nifty Mobility,23790.25
+2026-11-23,Nifty NBFC,55647.61
+2026-11-23,Nifty Next 100,5964.09
+2026-11-23,Nifty Next 50,72245.4
+2026-11-23,Nifty Non-Cyclical Consumer,15597.6
+2026-11-23,Nifty Oil & Gas,11306.9
+2026-11-23,Nifty PSE,9340.1
+2026-11-23,Nifty PSU Bank,9559.65
+2026-11-23,Nifty Pharma,28288.85
+2026-11-23,Nifty Power,8242.04
+2026-11-23,Nifty Private Bank,30659.85
+2026-11-23,Nifty REITs & InvITs,1382.16
+2026-11-23,Nifty REITs & InvITs 90:10,1379.52
+2026-11-23,Nifty REITs & Realty,1938.05
+2026-11-23,Nifty Realty,941.85
+2026-11-23,Nifty Retail,3127.38
+2026-11-23,Nifty Rural,15604.05
+2026-11-23,Nifty Services Sector,32707.65
+2026-11-23,Nifty Shariah 25,8010.85
+2026-11-23,Nifty Small Finance Banks & Microfinance Institutions,1183.56
+2026-11-23,Nifty Smallcap 250,17662.6
+2026-11-23,Nifty Smallcap 50,9896.55
+2026-11-23,Nifty Smallcap 500,20071.65
+2026-11-23,Nifty Smallcap250 Momentum Quality 100,47748.95
+2026-11-23,Nifty Smallcap250 Quality 50,24769.7
+2026-11-23,Nifty Sugar & Ethanol,2376.04
+2026-11-23,Nifty Telecommunications,3614.7
+2026-11-23,Nifty Top 10 Equal Weight,9369.55
+2026-11-23,Nifty Top 15 Equal Weight,10517.05
+2026-11-23,Nifty Top 20 Equal Weight,9385.95
+2026-11-23,Nifty Total Market,13384.0
+2026-11-23,Nifty Total Market Momentum Quality 50,42831.15
+2026-11-23,Nifty Transportation & Logistics,26496.2
+2026-11-23,Nifty Waves,1875.0
+2026-11-23,Nifty100 ESG Sector Leaders,4193.0
+2026-11-23,Nifty100 Equal Weight,34832.95
+2026-11-23,Nifty100 Liquid 15,8093.25
+2026-11-23,Nifty100 Low Volatility 30,20475.05
+2026-11-23,Nifty1000 Equal Weight,8046.39
+2026-11-23,Nifty200 Alpha 30,26273.2
+2026-11-23,Nifty200 Momentum 30,29672.9
+2026-11-23,Nifty200 Value 30,14686.0
+2026-11-23,Nifty50 Dividend Points,216.43
+2026-11-23,Nifty50 PR 1x Inverse,211.45
+2026-11-23,Nifty50 PR 2x Leverage,12947.45
+2026-11-23,Nifty50 Shariah,4333.65
+2026-11-23,Nifty50 TR 1x Inverse,171.4
+2026-11-23,Nifty50 TR 2x Leverage,19772.25
+2026-11-23,Nifty50 USD,9454.06
+2026-11-23,Nifty50 Value 20,12417.4
+2026-11-23,Nifty500 Ahimsa,3680.64
+2026-11-23,Nifty500 Equal Weight,14433.25
+2026-11-23,Nifty500 Flexicap Quality 30,10058.6
+2026-11-23,Nifty500 Growth 50,33750.49
+2026-11-23,Nifty500 Healthcare,22755.0
+2026-11-23,Nifty500 LargeMidSmall Equal-Cap Weighted,18440.2
+2026-11-23,Nifty500 Low Volatility 50,22685.1
+2026-11-23,Nifty500 Momentum 50,53574.9
+2026-11-23,Nifty500 Multicap 50:25:25,16663.55
+2026-11-23,Nifty500 Multicap India Manufacturing 50:30:20,16717.05
+2026-11-23,Nifty500 Multicap Infrastructure 50:30:20,14527.65
+2026-11-23,Nifty500 Multicap Momentum Quality 50,40057.85
+2026-11-23,Nifty500 Multifactor MQVLv 50,29995.15
+2026-11-23,Nifty500 Quality 50,18847.6
+2026-11-23,Nifty500 Shariah,6894.0
+2026-11-25,India VIX,17.67
+2026-11-25,NIFTY Alpha Low-Volatility 30,27180.15
+2026-11-25,NIFTY Alpha Quality Low-Volatility 30,23206.75
+2026-11-25,NIFTY Alpha Quality Value Low-Volatility 30,20227.15
+2026-11-25,NIFTY LargeMidcap 250,16987.95
+2026-11-25,NIFTY Midcap 100,61584.75
+2026-11-25,NIFTY Midcap150 Quality 50,23259.6
+2026-11-25,NIFTY Quality Low-Volatility 30,17446.5
+2026-11-25,NIFTY SME EMERGE,14013.5
+2026-11-25,NIFTY Smallcap 100,19229.35
+2026-11-25,NIFTY100 Alpha 30,17732.8
+2026-11-25,NIFTY100 ESG,5237.2
+2026-11-25,NIFTY100 Enhanced ESG,5273.25
+2026-11-25,NIFTY100 Quality 30,5820.15
+2026-11-25,NIFTY200 Quality 30,20033.65
+2026-11-25,NIFTY50 Equal Weight,34171.6
+2026-11-25,NIFTY500 Value 50,15528.7
+2026-11-25,Nifty 10 yr Benchmark G-Sec,2666.93
+2026-11-25,Nifty 10 yr Benchmark G-Sec (Clean Price),855.47
+2026-11-25,Nifty 100,26651.7
+2026-11-25,Nifty 1000,5837.21
+2026-11-25,Nifty 11-15 yr G-Sec Index,3378.0
+2026-11-25,Nifty 15 yr and above G-Sec Index,3546.31
+2026-11-25,Nifty 1D Rate Index,2629.85
+2026-11-25,Nifty 200,14562.8
+2026-11-25,Nifty 4-8 yr G-Sec Index,3330.21
+2026-11-25,Nifty 50,25819.25
+2026-11-25,Nifty 50 Arbitrage,2773.37
+2026-11-25,Nifty 50 Futures Index,6242.86
+2026-11-25,Nifty 50 Futures TR Index,27720.0
+2026-11-25,Nifty 500,24025.4
+2026-11-25,Nifty 8-13 yr G-Sec,3047.98
+2026-11-25,Nifty AI Catalysts,1023.98
+2026-11-25,Nifty Alpha 50,52613.45
+2026-11-25,Nifty Auto,28821.5
+2026-11-25,Nifty BHARAT Bond Index - April 2030,1611.79
+2026-11-25,Nifty BHARAT Bond Index - April 2031,1461.84
+2026-11-25,Nifty BHARAT Bond Index - April 2032,1324.34
+2026-11-25,Nifty BHARAT Bond Index - April 2033,1282.08
+2026-11-25,Nifty Bank,63703.25
+2026-11-25,Nifty CPSE,6195.85
+2026-11-25,Nifty Capital Goods,15373.29
+2026-11-25,Nifty Capital Markets,5752.35
+2026-11-25,Nifty Cement,14860.55
+2026-11-25,Nifty Chemicals,28226.45
+2026-11-25,Nifty Commercial & Transport Services,13983.23
+2026-11-25,Nifty Commodities,9370.95
+2026-11-25,Nifty Composite G-sec Index,3139.97
+2026-11-25,Nifty Conglomerate 50,15096.8
+2026-11-25,Nifty Construction,11198.68
+2026-11-25,Nifty Consumer Durables,38663.7
+2026-11-25,Nifty Consumer Services,3797.53
+2026-11-25,Nifty Core Housing,15687.1
+2026-11-25,Nifty Dividend Opportunities 50,5936.6
+2026-11-25,Nifty EV & New Age Automotive,3213.05
+2026-11-25,Nifty Energy,36669.2
+2026-11-25,Nifty FMCG,50143.5
+2026-11-25,Nifty Financial Services,28764.95
+2026-11-25,Nifty Financial Services 25/50,30681.5
+2026-11-25,Nifty Financial Services Ex-Bank,32386.95
+2026-11-25,Nifty Growth Sectors 15,12053.35
+2026-11-25,Nifty Healthcare Index,17803.6
+2026-11-25,Nifty High Beta 50,4378.8
+2026-11-25,Nifty High Dividend Yield 15,22488.49
+2026-11-25,Nifty Hospitals,4508.92
+2026-11-25,Nifty Housing,12148.8
+2026-11-25,Nifty Housing Finance,701.53
+2026-11-25,Nifty IPO,2410.7
+2026-11-25,Nifty IT,32207.55
+2026-11-25,Nifty India Consumption,12490.6
+2026-11-25,Nifty India Corporate Group Index - Aditya Birla Group,9685.9
+2026-11-25,Nifty India Corporate Group Index - Mahindra Group,38843.31
+2026-11-25,Nifty India Corporate Group Index - Tata Group,14711.01
+2026-11-25,Nifty India Corporate Group Index - Tata Group 25% Cap,14457.2
+2026-11-25,Nifty India Defence,8922.85
+2026-11-25,Nifty India Defence Equal Weight,8292.06
+2026-11-25,Nifty India Digital,8734.9
+2026-11-25,Nifty India FPI 150,1622.0
+2026-11-25,Nifty India Infrastructure & Logistics,11765.35
+2026-11-25,Nifty India Internet,1424.6
+2026-11-25,Nifty India Manufacturing,15963.3
+2026-11-25,Nifty India New Age Consumption,12343.75
+2026-11-25,Nifty India Railways PSU,2536.05
+2026-11-25,Nifty India Select 5 Corporate Groups (MAATR),39364.45
+2026-11-25,Nifty India Tourism,8511.0
+2026-11-25,Nifty Infrastructure,9598.35
+2026-11-25,Nifty Insurance,1883.68
+2026-11-25,Nifty Low Volatility 50,25401.55
+2026-11-25,Nifty MNC,30982.15
+2026-11-25,Nifty Media,1671.5
+2026-11-25,Nifty Metal,11578.5
+2026-11-25,Nifty Microcap 250,24718.6
+2026-11-25,Nifty MidSmall Financial Services,22371.05
+2026-11-25,Nifty MidSmall Healthcare,55075.3
+2026-11-25,Nifty MidSmall IT & Telecom,10037.4
+2026-11-25,Nifty MidSmall India Consumption,18864.75
+2026-11-25,Nifty MidSmallcap 400,20782.1
+2026-11-25,Nifty MidSmallcap400 50:50,20254.0
+2026-11-25,Nifty MidSmallcap400 Momentum Quality 100,51170.6
+2026-11-25,Nifty Midcap 150,22591.4
+2026-11-25,Nifty Midcap 50,17777.4
+2026-11-25,Nifty Midcap Liquid 15,16387.1
+2026-11-25,Nifty Midcap Select,14236.1
+2026-11-25,Nifty Midcap150 Momentum 50,62091.4
+2026-11-25,Nifty Mobility,24075.45
+2026-11-25,Nifty NBFC,56327.67
+2026-11-25,Nifty Next 100,6003.12
+2026-11-25,Nifty Next 50,72788.05
+2026-11-25,Nifty Non-Cyclical Consumer,15942.1
+2026-11-25,Nifty Oil & Gas,11418.55
+2026-11-25,Nifty PSE,9436.65
+2026-11-25,Nifty PSU Bank,9594.95
+2026-11-25,Nifty Pharma,28961.9
+2026-11-25,Nifty Power,8185.63
+2026-11-25,Nifty Private Bank,31337.95
+2026-11-25,Nifty REITs & InvITs,1377.77
+2026-11-25,Nifty REITs & InvITs 90:10,1374.03
+2026-11-25,Nifty REITs & Realty,1934.05
+2026-11-25,Nifty Realty,942.0
+2026-11-25,Nifty Retail,3190.01
+2026-11-25,Nifty Rural,15783.6
+2026-11-25,Nifty Services Sector,33236.7
+2026-11-25,Nifty Shariah 25,8174.55
+2026-11-25,Nifty Small Finance Banks & Microfinance Institutions,1190.75
+2026-11-25,Nifty Smallcap 250,17630.6
+2026-11-25,Nifty Smallcap 50,9849.2
+2026-11-25,Nifty Smallcap 500,20009.3
+2026-11-25,Nifty Smallcap250 Momentum Quality 100,47781.6
+2026-11-25,Nifty Smallcap250 Quality 50,24682.25
+2026-11-25,Nifty Sugar & Ethanol,2335.21
+2026-11-25,Nifty Telecommunications,3574.57
+2026-11-25,Nifty Top 10 Equal Weight,9541.0
+2026-11-25,Nifty Top 15 Equal Weight,10738.3
+2026-11-25,Nifty Top 20 Equal Weight,9568.65
+2026-11-25,Nifty Total Market,13530.65
+2026-11-25,Nifty Total Market Momentum Quality 50,42925.05
+2026-11-25,Nifty Transportation & Logistics,26803.2
+2026-11-25,Nifty Waves,1839.05
+2026-11-25,Nifty100 ESG Sector Leaders,4266.15
+2026-11-25,Nifty100 Equal Weight,35217.45
+2026-11-25,Nifty100 Liquid 15,8208.9
+2026-11-25,Nifty100 Low Volatility 30,20868.55
+2026-11-25,Nifty1000 Equal Weight,8028.53
+2026-11-25,Nifty200 Alpha 30,26225.55
+2026-11-25,Nifty200 Momentum 30,29575.05
+2026-11-25,Nifty200 Value 30,14787.3
+2026-11-25,Nifty50 Dividend Points,216.43
+2026-11-25,Nifty50 PR 1x Inverse,207.6
+2026-11-25,Nifty50 PR 2x Leverage,13423.0
+2026-11-25,Nifty50 Shariah,4434.75
+2026-11-25,Nifty50 TR 1x Inverse,168.25
+2026-11-25,Nifty50 TR 2x Leverage,20498.5
+2026-11-25,Nifty50 USD,9698.74
+2026-11-25,Nifty50 Value 20,12655.2
+2026-11-25,Nifty500 Ahimsa,3685.67
+2026-11-25,Nifty500 Equal Weight,14467.05
+2026-11-25,Nifty500 Flexicap Quality 30,10130.3
+2026-11-25,Nifty500 Growth 50,33735.48
+2026-11-25,Nifty500 Healthcare,23160.9
+2026-11-25,Nifty500 LargeMidSmall Equal-Cap Weighted,18550.25
+2026-11-25,Nifty500 Low Volatility 50,23025.75
+2026-11-25,Nifty500 Momentum 50,53302.3
+2026-11-25,Nifty500 Multicap 50:25:25,16809.0
+2026-11-25,Nifty500 Multicap India Manufacturing 50:30:20,16835.15
+2026-11-25,Nifty500 Multicap Infrastructure 50:30:20,14586.2
+2026-11-25,Nifty500 Multicap Momentum Quality 50,40080.1
+2026-11-25,Nifty500 Multifactor MQVLv 50,30325.2
+2026-11-25,Nifty500 Quality 50,18956.1
+2026-11-25,Nifty500 Shariah,6967.65
+2026-11-26,India VIX,16.84
+2026-11-26,NIFTY Alpha Low-Volatility 30,27132.65
+2026-11-26,NIFTY Alpha Quality Low-Volatility 30,23163.65
+2026-11-26,NIFTY Alpha Quality Value Low-Volatility 30,20253.15
+2026-11-26,NIFTY LargeMidcap 250,17026.85
+2026-11-26,NIFTY Midcap 100,61781.85
+2026-11-26,NIFTY Midcap150 Quality 50,23345.65
+2026-11-26,NIFTY Quality Low-Volatility 30,17472.5
+2026-11-26,NIFTY SME EMERGE,14041.9
+2026-11-26,NIFTY Smallcap 100,19372.15
+2026-11-26,NIFTY100 Alpha 30,17757.55
+2026-11-26,NIFTY100 ESG,5240.95
+2026-11-26,NIFTY100 Enhanced ESG,5276.85
+2026-11-26,NIFTY100 Quality 30,5855.25
+2026-11-26,NIFTY200 Quality 30,20197.3
+2026-11-26,NIFTY50 Equal Weight,34219.8
+2026-11-26,NIFTY500 Value 50,15549.95
+2026-11-26,Nifty 10 yr Benchmark G-Sec,2654.45
+2026-11-26,Nifty 10 yr Benchmark G-Sec (Clean Price),851.28
+2026-11-26,Nifty 100,26705.2
+2026-11-26,Nifty 1000,5851.65
+2026-11-26,Nifty 11-15 yr G-Sec Index,3362.36
+2026-11-26,Nifty 15 yr and above G-Sec Index,3531.14
+2026-11-26,Nifty 1D Rate Index,2630.26
+2026-11-26,Nifty 200,14595.35
+2026-11-26,Nifty 4-8 yr G-Sec Index,3327.17
+2026-11-26,Nifty 50,25884.5
+2026-11-26,Nifty 50 Arbitrage,2771.65
+2026-11-26,Nifty 50 Futures Index,6265.1
+2026-11-26,Nifty 50 Futures TR Index,27823.57
+2026-11-26,Nifty 500,24086.5
+2026-11-26,Nifty 8-13 yr G-Sec,3034.97
+2026-11-26,Nifty AI Catalysts,1027.99
+2026-11-26,Nifty Alpha 50,53125.65
+2026-11-26,Nifty Auto,28623.45
+2026-11-26,Nifty BHARAT Bond Index - April 2030,1613.06
+2026-11-26,Nifty BHARAT Bond Index - April 2031,1462.04
+2026-11-26,Nifty BHARAT Bond Index - April 2032,1323.42
+2026-11-26,Nifty BHARAT Bond Index - April 2033,1280.89
+2026-11-26,Nifty Bank,63535.3
+2026-11-26,Nifty CPSE,6222.55
+2026-11-26,Nifty Capital Goods,15431.16
+2026-11-26,Nifty Capital Markets,5974.6
+2026-11-26,Nifty Cement,14767.9
+2026-11-26,Nifty Chemicals,28467.8
+2026-11-26,Nifty Commercial & Transport Services,13914.29
+2026-11-26,Nifty Commodities,9429.25
+2026-11-26,Nifty Composite G-sec Index,3127.09
+2026-11-26,Nifty Conglomerate 50,15117.0
+2026-11-26,Nifty Construction,11199.08
+2026-11-26,Nifty Consumer Durables,38149.9
+2026-11-26,Nifty Consumer Services,3767.65
+2026-11-26,Nifty Core Housing,15669.7
+2026-11-26,Nifty Dividend Opportunities 50,6001.3
+2026-11-26,Nifty EV & New Age Automotive,3208.6
+2026-11-26,Nifty Energy,36880.3
+2026-11-26,Nifty FMCG,49673.55
+2026-11-26,Nifty Financial Services,28718.9
+2026-11-26,Nifty Financial Services 25/50,30649.45
+2026-11-26,Nifty Financial Services Ex-Bank,32558.3
+2026-11-26,Nifty Growth Sectors 15,12193.2
+2026-11-26,Nifty Healthcare Index,17839.95
+2026-11-26,Nifty High Beta 50,4388.7
+2026-11-26,Nifty High Dividend Yield 15,22695.64
+2026-11-26,Nifty Hospitals,4491.75
+2026-11-26,Nifty Housing,12158.15
+2026-11-26,Nifty Housing Finance,699.87
+2026-11-26,Nifty IPO,2426.7
+2026-11-26,Nifty IT,33386.95
+2026-11-26,Nifty India Consumption,12378.1
+2026-11-26,Nifty India Corporate Group Index - Aditya Birla Group,9704.45
+2026-11-26,Nifty India Corporate Group Index - Mahindra Group,38928.67
+2026-11-26,Nifty India Corporate Group Index - Tata Group,14886.89
+2026-11-26,Nifty India Corporate Group Index - Tata Group 25% Cap,14542.05
+2026-11-26,Nifty India Defence,8952.85
+2026-11-26,Nifty India Defence Equal Weight,8342.59
+2026-11-26,Nifty India Digital,8892.9
+2026-11-26,Nifty India FPI 150,1626.3
+2026-11-26,Nifty India Infrastructure & Logistics,11778.3
+2026-11-26,Nifty India Internet,1436.5
+2026-11-26,Nifty India Manufacturing,15990.0
+2026-11-26,Nifty India New Age Consumption,12328.95
+2026-11-26,Nifty India Railways PSU,2558.8
+2026-11-26,Nifty India Select 5 Corporate Groups (MAATR),39560.55
+2026-11-26,Nifty India Tourism,8409.55
+2026-11-26,Nifty Infrastructure,9603.95
+2026-11-26,Nifty Insurance,1883.41
+2026-11-26,Nifty Low Volatility 50,25402.15
+2026-11-26,Nifty MNC,30915.9
+2026-11-26,Nifty Media,1665.75
+2026-11-26,Nifty Metal,11713.5
+2026-11-26,Nifty Microcap 250,24726.35
+2026-11-26,Nifty MidSmall Financial Services,22611.45
+2026-11-26,Nifty MidSmall Healthcare,55294.5
+2026-11-26,Nifty MidSmall IT & Telecom,9979.8
+2026-11-26,Nifty MidSmall India Consumption,18885.6
+2026-11-26,Nifty MidSmallcap 400,20860.05
+2026-11-26,Nifty MidSmallcap400 50:50,20339.95
+2026-11-26,Nifty MidSmallcap400 Momentum Quality 100,51667.3
+2026-11-26,Nifty Midcap 150,22650.0
+2026-11-26,Nifty Midcap 50,17885.1
+2026-11-26,Nifty Midcap Liquid 15,16641.6
+2026-11-26,Nifty Midcap Select,14340.6
+2026-11-26,Nifty Midcap150 Momentum 50,62694.1
+2026-11-26,Nifty Mobility,23896.5
+2026-11-26,Nifty NBFC,55355.5
+2026-11-26,Nifty Next 100,6009.48
+2026-11-26,Nifty Next 50,72756.95
+2026-11-26,Nifty Non-Cyclical Consumer,15767.7
+2026-11-26,Nifty Oil & Gas,11457.4
+2026-11-26,Nifty PSE,9446.35
+2026-11-26,Nifty PSU Bank,9529.9
+2026-11-26,Nifty Pharma,29090.85
+2026-11-26,Nifty Power,8193.02
+2026-11-26,Nifty Private Bank,31283.75
+2026-11-26,Nifty REITs & InvITs,1381.93
+2026-11-26,Nifty REITs & InvITs 90:10,1379.42
+2026-11-26,Nifty REITs & Realty,1964.75
+2026-11-26,Nifty Realty,972.85
+2026-11-26,Nifty Retail,3170.77
+2026-11-26,Nifty Rural,15664.75
+2026-11-26,Nifty Services Sector,33557.35
+2026-11-26,Nifty Shariah 25,8231.2
+2026-11-26,Nifty Small Finance Banks & Microfinance Institutions,1166.68
+2026-11-26,Nifty Smallcap 250,17735.3
+2026-11-26,Nifty Smallcap 50,9907.6
+2026-11-26,Nifty Smallcap 500,20099.3
+2026-11-26,Nifty Smallcap250 Momentum Quality 100,48115.3
+2026-11-26,Nifty Smallcap250 Quality 50,24883.05
+2026-11-26,Nifty Sugar & Ethanol,2398.02
+2026-11-26,Nifty Telecommunications,3543.25
+2026-11-26,Nifty Top 10 Equal Weight,9574.2
+2026-11-26,Nifty Top 15 Equal Weight,10761.55
+2026-11-26,Nifty Top 20 Equal Weight,9610.9
+2026-11-26,Nifty Total Market,13563.9
+2026-11-26,Nifty Total Market Momentum Quality 50,43489.3
+2026-11-26,Nifty Transportation & Logistics,26586.85
+2026-11-26,Nifty Waves,1843.35
+2026-11-26,Nifty100 ESG Sector Leaders,4273.1
+2026-11-26,Nifty100 Equal Weight,35255.4
+2026-11-26,Nifty100 Liquid 15,8243.35
+2026-11-26,Nifty100 Low Volatility 30,20881.0
+2026-11-26,Nifty1000 Equal Weight,8051.23
+2026-11-26,Nifty200 Alpha 30,26356.2
+2026-11-26,Nifty200 Momentum 30,30000.0
+2026-11-26,Nifty200 Value 30,14794.5
+2026-11-26,Nifty50 Dividend Points,216.43
+2026-11-26,Nifty50 PR 1x Inverse,207.1
+2026-11-26,Nifty50 PR 2x Leverage,13488.75
+2026-11-26,Nifty50 Shariah,4492.2
+2026-11-26,Nifty50 TR 1x Inverse,167.85
+2026-11-26,Nifty50 TR 2x Leverage,20598.85
+2026-11-26,Nifty50 USD,9701.96
+2026-11-26,Nifty50 Value 20,12780.0
+2026-11-26,Nifty500 Ahimsa,3715.07
+2026-11-26,Nifty500 Equal Weight,14512.65
+2026-11-26,Nifty500 Flexicap Quality 30,10193.35
+2026-11-26,Nifty500 Growth 50,33994.83
+2026-11-26,Nifty500 Healthcare,23223.15
+2026-11-26,Nifty500 LargeMidSmall Equal-Cap Weighted,18614.2
+2026-11-26,Nifty500 Low Volatility 50,23055.9
+2026-11-26,Nifty500 Momentum 50,54045.3
+2026-11-26,Nifty500 Multicap 50:25:25,16860.6
+2026-11-26,Nifty500 Multicap India Manufacturing 50:30:20,16911.5
+2026-11-26,Nifty500 Multicap Infrastructure 50:30:20,14622.25
+2026-11-26,Nifty500 Multicap Momentum Quality 50,40506.75
+2026-11-26,Nifty500 Multifactor MQVLv 50,30398.2
+2026-11-26,Nifty500 Quality 50,19250.5
+2026-11-26,Nifty500 Shariah,7010.5
