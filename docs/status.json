@@ -2,7 +2,7 @@
  "mode": "live",
  "price_src": "Fyers (market-data)",
  "fyers_stocks": 1812,
- "fyers_last": "2026-11-20",
+ "fyers_last": "2026-11-27",
  "fyers_missing": [
   "HMT",
   "RAJESHEXPO",
@@ -33,7 +33,7 @@
   "IL&FSENGG",
   "RAJESHEXPO"
  ],
- "asof": "20 Nov 2026",
+ "asof": "27 Nov 2026",
  "priced": 1812,
  "universe": 1815,
  "groups": {
