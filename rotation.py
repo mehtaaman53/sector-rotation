@@ -5,7 +5,8 @@ Groups: data/groups.csv (scanthecharts se liya, saaf kiya hua — 1,815 stocks, 
 Har group EQUAL-WEIGHT hai (koi heavyweight nahi).
 
 Har run pe:
-  1. Saare stocks ka 3 saal ka daily price (Yahoo) + NSE official benchmarks
+  1. Saare stocks + benchmarks ka daily price — SIRF Fyers (market-data repo), Yahoo nahi.
+     Naya Fyers data na ho to dashboard nahi badalta (FORCE_BUILD=1 se zabardasti).
   2. Har sector / industry / theme ka equal-weight index
   3. Returns (1D…YTD), rank + rank change, breadth, 20D highs/lows
   4. RRG — WEEKLY aur MONTHLY (group vs Nifty 500)
@@ -26,14 +27,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 GROUPS_CSV = os.path.join(ROOT, "data", "groups.csv")
 
-BENCH_NAMES = {  # NSE archive naam → apna naam
-    "NIFTY 50": ["Nifty 50"],
-    "NIFTY 500": ["Nifty 500"],
-    "NIFTY MIDCAP 150": ["Nifty Midcap 150"],
-    "NIFTY SMALLCAP 250": ["Nifty Smallcap 250"],
-}
-BENCH_YAHOO = {"NIFTY 50": "^NSEI", "NIFTY 500": "^CRSLDX",
-               "NIFTY MIDCAP 150": "NIFTYMIDCAP150.NS", "NIFTY SMALLCAP 250": "NIFTYSMLCAP250.NS"}
 GROUP_BENCH = "NIFTY 500"
 
 # timeframe → kitne trading din
@@ -51,82 +44,6 @@ def load_groups():
     return g
 
 
-def yahoo_ticker(sym):
-    return sym + ".NS"
-
-
-def fetch_prices(syms, period="4y", chunk=60):
-    """Stocks ko batches mein Yahoo se laao. Return: close & volume (date x symbol)."""
-    import yfinance as yf
-    closes, vols = [], []
-    for i in range(0, len(syms), chunk):
-        part = syms[i:i + chunk]
-        tick = [yahoo_ticker(s) for s in part]
-        for attempt in range(3):
-            try:
-                df = yf.download(tick, period=period, interval="1d", auto_adjust=True,
-                                 progress=False, group_by="column", threads=True)
-                if df is None or df.empty:
-                    raise ValueError("empty")
-                c = df["Close"] if isinstance(df.columns, pd.MultiIndex) else df[["Close"]].set_axis(tick, axis=1)
-                v = df["Volume"] if isinstance(df.columns, pd.MultiIndex) else df[["Volume"]].set_axis(tick, axis=1)
-                closes.append(c); vols.append(v)
-                break
-            except Exception as e:
-                print(f"  batch {i // chunk + 1} fail ({e}), retry {attempt + 1}")
-                time.sleep(5 * (attempt + 1))
-        time.sleep(1.5)
-        print(f"  prices: {min(i + chunk, len(syms))}/{len(syms)}")
-    close = pd.concat(closes, axis=1) if closes else pd.DataFrame()
-    vol = pd.concat(vols, axis=1) if vols else pd.DataFrame()
-    for d in (close, vol):
-        d.columns = [c.replace(".NS", "") for c in d.columns]
-        d.index = pd.to_datetime(d.index).tz_localize(None).normalize()
-    close = close.loc[:, ~close.columns.duplicated()]
-    vol = vol.loc[:, ~vol.columns.duplicated()]
-    return close.sort_index(), vol.sort_index()
-
-
-def yahoo_action_after(sym, day, ratio):
-    """Yahoo ke hisaab se `day` ke baad split/bonus/dividend hua? (sirf un stocks ke liye jinka jod nahi mila)"""
-    try:
-        import yfinance as yf
-        a = yf.Ticker(yahoo_ticker(sym)).actions
-        if a is None or a.empty:
-            return False
-        a.index = pd.to_datetime(a.index).tz_localize(None).normalize()
-        a = a[a.index > day]
-        return bool(((a.get("Dividends", 0) > 0) | (a.get("Stock Splits", 0) > 0)).any())
-    except Exception:
-        return abs(ratio - 1) < 0.15     # check na ho paaye: chhota fark (dividend) maan lo, bada fark mat jodo
-
-
-def fetch_benchmarks():
-    """Pehle NSE official (data/nse_indices.csv), na mile to Yahoo."""
-    out, src = {}, {}
-    try:
-        import nse_data
-        nse = nse_data.update_history()
-        for k, names in BENCH_NAMES.items():
-            col = nse_data.pick(nse, *names)
-            if col is not None and nse[col].notna().sum() > 260:
-                out[k] = nse[col].dropna(); src[k] = "NSE: " + col
-    except Exception as e:
-        print("NSE data fail:", e)
-    missing = [k for k in BENCH_NAMES if k not in out]
-    if missing:
-        import yfinance as yf
-        for k in missing:
-            try:
-                h = yf.Ticker(BENCH_YAHOO[k]).history(period="4y", interval="1d", auto_adjust=True)["Close"].dropna()
-                h.index = h.index.tz_localize(None).normalize()
-                if len(h) > 260:
-                    out[k] = h; src[k] = "Yahoo " + BENCH_YAHOO[k]
-            except Exception as e:
-                print(f"  bench {k} fail: {e}")
-    return pd.DataFrame(out).sort_index(), src
-
-
 # ── Fyers data (market-data repo) ────────────────────────────────────────
 MD_DIR = os.environ.get("MARKET_DATA_DIR", os.path.join(ROOT, "market-data", "data", "daily"))
 FY_BENCH = {"NIFTY 50": "NIFTY50-INDEX", "NIFTY 500": "NIFTY500-INDEX",
@@ -142,7 +59,8 @@ def adjust_gaps(df):
         return df, 0
     df = df.astype(float)
     ratio = df["open"] / df["close"].shift(1)
-    hits = ratio[(ratio < 0.65) | (ratio > 1.6)].dropna()
+    ratio = ratio[np.isfinite(ratio) & (ratio > 0)]
+    hits = ratio[(ratio < 0.65) | (ratio > 1.6)]
     for day, r in hits.items():
         before = df.index < day
         for c in ("open", "high", "low", "close"):
@@ -158,8 +76,18 @@ def read_fyers(sym):
             df = pd.read_csv(p, parse_dates=["date"]).set_index("date").sort_index()
             df = df[df.index >= pd.Timestamp.today().normalize() - pd.DateOffset(years=YEARS)]
             df.index = df.index.normalize()
-            return df[~df.index.duplicated(keep="last")]
+            df = df[~df.index.duplicated(keep="last")]
+            return clean_fyers(df)
     return None
+
+
+def clean_fyers(df):
+    """Fyers ki kachra rows hatao (21 Nov 2026 wali galti dobara na ho):
+    - Shanivar/Ravivar ki rows: NSE ke mock-trading session ka nakli data aa jaata hai
+    - open/high/low/close mein 0, minus ya khaali: us din trade nahi hua, Fyers ne 0 bhar diya"""
+    px = df[["open", "high", "low", "close"]]
+    ok = (df.index.dayofweek < 5) & (px > 0).all(axis=1) & px.notna().all(axis=1)
+    return df[ok]
 
 
 def fyers_available():
@@ -561,63 +489,26 @@ def main():
         status["bench_src"] = "demo"
     else:
         syms = groups["symbol"].tolist()
-        if fyers_available():
-            # 1) Fyers (aapka market-data repo) — main source
-            close, vol, adj, miss = load_fyers(syms)
-            bench = load_fyers_bench()
-            status.update({"price_src": "Fyers (market-data)", "fyers_stocks": close.shape[1],
-                           "fyers_last": close.index.max().strftime("%Y-%m-%d"), "demerger_adjusted": adj})
-            # NSE official se benchmark ka aakhri din check — Fyers peeche ho to Yahoo se baaki din bharo
-            nse_b, _ = fetch_benchmarks()
-            last_needed = max(bench.index.max(), nse_b.index.max())
-            if last_needed > bench.index.max():
-                bench = bench.combine_first(nse_b)
-            stale = [s for s in close.columns if close[s].last_valid_index() is None or close[s].last_valid_index() < last_needed]
-            todo = sorted(set(stale) | set(miss))
-            status["yahoo_filled"] = len(todo)
-            if todo:
-                print(f"Yahoo se bharna: {len(todo)} stocks (Fyers mein nahi / purana)")
-                yc, yv = fetch_prices(todo, period="3mo" if not miss or len(todo) > len(miss) else "4y")
-                if miss:
-                    mc, mv = fetch_prices(miss, period="4y")
-                    yc = yc.combine_first(mc) if not yc.empty else mc
-                    yv = yv.combine_first(mv) if not yv.empty else mv
-                joined, skipped = [], []
-                for s in yc.columns:
-                    new = yc[s].dropna()
-                    if s in close.columns:
-                        lv = close[s].last_valid_index()
-                        if lv is not None and new[new.index > lv].size and lv in new.index and close.at[lv, s] > 0:
-                            # Jod wale din Fyers aur Yahoo ka price milao. Beech mein split/bonus/dividend hua ho
-                            # to Yahoo ne purane din adjust kar diye honge -> Fyers history ko usi ratio se adjust karo
-                            ratio = float(new.at[lv] / close.at[lv, s])
-                            if abs(ratio - 1) > 0.005:
-                                if yahoo_action_after(s, lv, ratio):
-                                    close.loc[:lv, s] = close.loc[:lv, s] * ratio
-                                    if abs(ratio - 1) > 0.15 and s in vol.columns:   # split/bonus: volume bhi
-                                        vol.loc[:lv, s] = vol.loc[:lv, s] / ratio
-                                    joined.append(f"{s} x{ratio:.3f}")
-                                else:   # koi corporate action nahi, phir bhi fark = Yahoo galat. Fyers hi rakho.
-                                    skipped.append(s)
-                                    continue
-                        new = new[new.index > lv] if lv is not None else new
-                    if new.empty:
-                        continue
-                    close = close.reindex(close.index.union(new.index))
-                    vol = vol.reindex(vol.index.union(new.index))
-                    close.loc[new.index, s] = new.values
-                    if s in yv.columns:
-                        vol.loc[new.index, s] = yv[s].reindex(new.index).values
-                status["yahoo_join_adjusted"], status["yahoo_join_skipped"] = joined, skipped
-                if joined or skipped:
-                    print(f"Jod adjust: {joined}  |  Yahoo galat, chhoda: {skipped}")
-            status["bench_src"] = {k: "Fyers" for k in bench.columns}
-        else:
-            # 2) Backup: Yahoo + NSE
-            bench, status["bench_src"] = fetch_benchmarks()
-            status["price_src"] = "Yahoo (market-data repo nahi mila)"
-            print(f"Downloading {len(syms)} stocks…")
-            close, vol = fetch_prices(syms)
+        if not fyers_available():
+            # Sirf Fyers data use hota hai (Yahoo se mix nahi). Data na mile to purana dashboard hi rehne do.
+            sys.exit(f"Fyers data nahi mila ({MD_DIR}) — dashboard update nahi kiya.")
+        close, vol, adj, miss = load_fyers(syms)
+        bench = load_fyers_bench()
+        fy_last = close.index.max().strftime("%Y-%m-%d")
+        status.update({"price_src": "Fyers (market-data)", "fyers_stocks": close.shape[1],
+                       "fyers_last": fy_last, "fyers_missing": miss, "demerger_adjusted": adj})
+        missing_bench = sorted(set(FY_BENCH) - set(bench.columns))
+        if missing_bench:
+            sys.exit(f"Fyers mein benchmark nahi mila: {missing_bench} — dashboard update nahi kiya.")
+        # Naya Fyers data nahi aaya to kuch mat badlo (schedule wale run). Push / manual run hamesha banata hai.
+        prev_last = None
+        try:
+            prev_last = json.load(open(os.path.join(OUT, "status.json"))).get("fyers_last")
+        except Exception:
+            pass
+        if os.environ.get("FORCE_BUILD") != "1" and prev_last and fy_last <= prev_last:
+            print(f"Naya Fyers data nahi (aakhri din {fy_last}) — dashboard waisa hi rakha.")
+            return
     missing = sorted(set(groups["symbol"]) - set(close.columns[close.notna().sum() > 30]))
     status["missing_prices"] = missing
     res = analyse(groups, close, vol, bench)
