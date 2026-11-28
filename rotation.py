@@ -506,7 +506,10 @@ def main():
             prev_last = json.load(open(os.path.join(OUT, "status.json"))).get("fyers_last")
         except Exception:
             pass
-        if os.environ.get("FORCE_BUILD") != "1" and prev_last and fy_last <= prev_last:
+        # Shanivar ka alert run (SEND_ALERT=1) kabhi skip nahi hota — Friday ka data shukravar raat ko hi
+        # ban chuka hota hai, isliye wahan "naya data" nahi milta aur alert chhoot jaata.
+        if (os.environ.get("FORCE_BUILD") != "1" and os.environ.get("SEND_ALERT") != "1"
+                and prev_last and fy_last <= prev_last):
             print(f"Naya Fyers data nahi (aakhri din {fy_last}) — dashboard waisa hi rakha.")
             return
     missing = sorted(set(groups["symbol"]) - set(close.columns[close.notna().sum() > 30]))
