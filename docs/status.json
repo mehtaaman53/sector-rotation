@@ -2,7 +2,7 @@
  "mode": "live",
  "price_src": "Fyers (market-data)",
  "fyers_stocks": 1812,
- "fyers_last": "2026-12-04",
+ "fyers_last": "2026-12-11",
  "fyers_missing": [
   "HMT",
   "RAJESHEXPO",
@@ -22,6 +22,7 @@
   "BBL": 2,
   "INTERARCH": 1,
   "AJMERA": 1,
+  "SPAL": 1,
   "BCG": 1,
   "BNAGROCHEM": 2,
   "NIITLTD": 1,
@@ -35,16 +36,12 @@
   "IL&FSENGG",
   "RAJESHEXPO"
  ],
- "asof": "04 Dec 2026",
+ "asof": "11 Dec 2026",
  "priced": 1812,
  "universe": 1815,
  "groups": {
   "sector": 22,
   "industry": 165,
   "theme": 101
- },
- "telegram": {
-  "sent": true,
-  "status": 200
  }
 }
