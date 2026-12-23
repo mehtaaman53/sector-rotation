@@ -2,7 +2,7 @@
  "mode": "live",
  "price_src": "Fyers (market-data)",
  "fyers_stocks": 1812,
- "fyers_last": "2026-12-11",
+ "fyers_last": "2026-12-23",
  "fyers_missing": [
   "HMT",
   "RAJESHEXPO",
@@ -10,6 +10,8 @@
  ],
  "demerger_adjusted": {
   "TECHM": 1,
+  "BOSCHLTD": 1,
+  "CHOICEIN": 1,
   "EDELWEISS": 1,
   "STAR": 1,
   "SANOFI": 1,
