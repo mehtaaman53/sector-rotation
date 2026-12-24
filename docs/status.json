@@ -2,7 +2,7 @@
  "mode": "live",
  "price_src": "Fyers (market-data)",
  "fyers_stocks": 1812,
- "fyers_last": "2026-12-23",
+ "fyers_last": "2026-12-24",
  "fyers_missing": [
   "HMT",
   "RAJESHEXPO",
@@ -17,6 +17,7 @@
   "SANOFI": 1,
   "PAISALO": 2,
   "UEL": 3,
+  "SBCL": 1,
   "ABFRL": 1,
   "QUESS": 1,
   "FIEMIND": 2,
@@ -38,7 +39,7 @@
   "IL&FSENGG",
   "RAJESHEXPO"
  ],
- "asof": "11 Dec 2026",
+ "asof": "24 Dec 2026",
  "priced": 1812,
  "universe": 1815,
  "groups": {
